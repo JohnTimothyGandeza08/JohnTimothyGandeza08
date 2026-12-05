@@ -43,4 +43,5 @@ Welcome to my GitHub Profile! I am passionate about Photo and Video Editing and 
 ## Let's Connect!
 
 **Email:** [jtgandeza@gmail.com](mailto:jtgandeza@gmail.com)
-**Github** [JohnTimothyGandeza08]
+
+**Github** [JohnTimothyGandeza08](https://github.com/JohnTimothyGandeza08)
