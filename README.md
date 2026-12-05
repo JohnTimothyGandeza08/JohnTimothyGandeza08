@@ -2,11 +2,11 @@ JohnTimothyGandeza88 / README.md
 
 # Hi there, I'm John Timothy M. Gandeza! 👋
 
-Welcome to my GitHub Profile! I am passionate about Photo and Video Editing and Web Development. I thrive on solving intricate problems and architecting elegant solutions. My journey in tech commenced with the BS Information Technology program.
+Welcome to my GitHub Profile! I am passionate about Photo and Video Editing and Web Development. I thrive on solving intricate problems and architecting elegant solutions. My tech journey began with the BS Information Technology program.
 
 ---
 
-## Educational
+## Education
 
 **College**
 
@@ -35,10 +35,17 @@ Welcome to my GitHub Profile! I am passionate about Photo and Video Editing and 
 
 *   **Web Development & Programming:** HTML, CSS, PHP, JavaScript, Java, Python, Dart, Flutter
 *  **Tools & IDEs:** VS Code, IntelliJ Idea, Eclipse, Pycharm, Git, Github
-*  **Photo & Video Editing:** Figma, Adobe Photoshop, Capcut, Canva, PicsArt
+*  **Photo & Video Editing:** Figma, Adobe Photoshop, CapCut, Canva, PicsArt
 *   **Database:** SQLite, MongoDB, MySQL
 
 ---
+
+## Featured Projects
+
+ - **EraSync-System**
+   *A system that is all about tracking the availability of school uniforms.*
+   `HTML` `CSS` `JavaScript` - [View_Repo](https://github.com/JohnTimothyGandeza08/EraSync-System)
+   
 
 ## Let's Connect!
 
