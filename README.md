@@ -1,9 +1,8 @@
 <h1 align="center">Hi there, I'm John Timothy M. Gandeza! 👋</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Web_Developer-00599C?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Photo_%26_Video_Editor-FF3366?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tech_Enthusiast-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Information_Technology_Student-0078D4?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/Aspiring_Web_Developer-4CAF50?style=for-the-badge&logo=codeigniter&logoColor=white" />
 </p>
 
 <p align="center">
