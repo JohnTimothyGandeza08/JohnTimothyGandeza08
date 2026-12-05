@@ -92,13 +92,13 @@ Welcome to my GitHub Profile! I am passionate about Photo and Video Editing and 
 
 ### 📜 Certifications
 
-| Certification | Issuer | Link |
-| :--- | :--- | :--- |
-| NoSQL and DBaaS 101 | Cognitive Class | <a href="#">View Certificate</a> |
-| SQL and Relational Databases 101 | Cognitive Class | <a href="#">View Certificate</a> |
-| OCI Foundations Associate (2025) | Oracle | <a href="#">View Certificate</a> |
-| Oracle Data Platform Foundations Associate (2025) | Oracle | <a href="#">View Certificate</a> |
-| OCI AI Foundations Associate (2025) | Oracle | <a href="#">View Certificate</a> |
+| Certification | Issuer |
+| :--- | :--- |
+| NoSQL and DBaaS 101 | Cognitive Class |
+| SQL and Relational Databases 101 | Cognitive Class |
+| OCI Foundations Associate (2025) | Oracle |
+| Oracle Data Platform Foundations Associate (2025) | Oracle |
+| OCI AI Foundations Associate (2025) | Oracle |
 
 ---
 
