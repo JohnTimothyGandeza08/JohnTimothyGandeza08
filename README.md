@@ -8,12 +8,17 @@ Welcome to my GitHub Profile! I am passionate about Photo and Video Editing and 
 
 ## Educational
 
-**BS Information Technology**
+**College**
 
 *   **School:** New Era University
 *   **Course:** Bachelor of Science in Information Technology
 *   **2024-Present**
 
+**Senior High School**
+
+*   **School:** New Era University Integrated School
+*   **Strand:** STEM( Science, Technology, Engineering, Mathemetica
+*   **2022-2024**
 ---
 
 ## Certifications
@@ -26,15 +31,16 @@ Welcome to my GitHub Profile! I am passionate about Photo and Video Editing and 
 
 ---
 
-## Skill Sets
+## ToolKits
 
-*   **Web Development:** HTML, CSS, PHP
-*   **Programming:** HTML, CSS, Laragon
-*   **Tools:** VS Code, IntelliJ
-*   **Database:** SQL
+*   **Web Development & Programming:** HTML, CSS, PHP, JavaScript, Java, Python, Dart, Flutter
+*  **Tools & IDEs:** VS Code, IntelliJ Idea, Eclipse, Pycharm, Git, Github
+*  **Photo & Video Editing:** Figma, Adobe Photoshop, Capcut, Canva, PicsArt
+*   **Database:** SQLite, MongoDB, MySQL
 
 ---
 
 ## Let's Connect!
 
 **Email:** [jtgandeza@gmail.com](mailto:jtgandeza@gmail.com)
+**Github** [JohnTimothyGandeza08]
